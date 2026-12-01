@@ -1,0 +1,4 @@
+form-data/config.php
+*.bak*
+public/.user.ini
+public/php.ini
